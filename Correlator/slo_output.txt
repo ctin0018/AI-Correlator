@@ -1,0 +1,347 @@
+STATUS: 200
+ITEMS LENGTH: 1
+ITEMS: [
+  {
+    "service": "MIP I-Akaun",
+    "journey": "User Login",
+    "mapped_slo": "Login Success Rate",
+    "initial_value": 100.0,
+    "current_value": 80.0,
+    "previous_value": 100.0,
+    "state": "breached",
+    "active_incident_id": "incident-90bf3ed217f8",
+    "run_id": "run-a3edcb7f539b",
+    "updated_at": "2026-04-04T10:33:04Z"
+  }
+]
+HISTORY LENGTH: 41
+HISTORY: [
+  {
+    "history_id": "sloh-a7864bc00020",
+    "run_id": null,
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "startup_initialization",
+    "created_at": "2026-04-03T14:05:59+00:00"
+  },
+  {
+    "history_id": "sloh-de8ee0857635",
+    "run_id": "run-d7a9e02d09a8",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-03T14:05:59+00:00"
+  },
+  {
+    "history_id": "sloh-fce431700dd5",
+    "run_id": "run-d7a9e02d09a8",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-03T14:06:03+00:00"
+  },
+  {
+    "history_id": "sloh-52b03d8b4fd2",
+    "run_id": "run-d3b2944e02b2",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-03T14:07:42+00:00"
+  },
+  {
+    "history_id": "sloh-2e1e73dc344d",
+    "run_id": "run-d3b2944e02b2",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-03T14:07:46+00:00"
+  },
+  {
+    "history_id": "sloh-2eb79ab4a7bd",
+    "run_id": "run-893a92a2c7f9",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-03T14:08:18+00:00"
+  },
+  {
+    "history_id": "sloh-0bc8dff9bcad",
+    "run_id": "run-1f132e88f7cf",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-03T14:09:00+00:00"
+  },
+  {
+    "history_id": "sloh-f1cc60b8a3bd",
+    "run_id": "run-67c0a28a579c",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-03T14:11:03+00:00"
+  },
+  {
+    "history_id": "sloh-9412ee09bb25",
+    "run_id": "run-67c0a28a579c",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-03T14:11:13+00:00"
+  },
+  {
+    "history_id": "sloh-fab78b4da2bf",
+    "run_id": "run-ea440e3b5fbf",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-03T14:14:27+00:00"
+  },
+  {
+    "history_id": "sloh-577d2b88143f",
+    "run_id": "run-ea440e3b5fbf",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-03T14:14:41+00:00"
+  },
+  {
+    "history_id": "sloh-f459e5dad1a3",
+    "run_id": "run-3f04da0a6eb4",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-03T14:17:35+00:00"
+  },
+  {
+    "history_id": "sloh-c4cabe41f24a",
+    "run_id": "run-3f04da0a6eb4",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-03T14:17:35+00:00"
+  },
+  {
+    "history_id": "sloh-89fe653ef1aa",
+    "run_id": "run-423456daa18a",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-03T14:21:43+00:00"
+  },
+  {
+    "history_id": "sloh-497659e5cca9",
+    "run_id": "run-423456daa18a",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-03T14:21:43+00:00"
+  },
+  {
+    "history_id": "sloh-c2ba05a1a5c2",
+    "run_id": "run-603efbb02793",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-03T14:25:05+00:00"
+  },
+  {
+    "history_id": "sloh-b5a0a347e3c4",
+    "run_id": "run-603efbb02793",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-03T14:25:05+00:00"
+  },
+  {
+    "history_id": "sloh-7932cbf9e8c6",
+    "run_id": "run-b4216856727f",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T02:00:49+00:00"
+  },
+  {
+    "history_id": "sloh-413c7b6a54e0",
+    "run_id": "run-b4216856727f",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T02:00:49+00:00"
+  },
+  {
+    "history_id": "sloh-6a5cddab2c39",
+    "run_id": "run-a7ede6fdcdeb",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T02:01:04+00:00"
+  },
+  {
+    "history_id": "sloh-a43493120816",
+    "run_id": "run-a7ede6fdcdeb",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T02:01:04+00:00"
+  },
+  {
+    "history_id": "sloh-ed48afaab42a",
+    "run_id": "run-751594962561",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T02:06:27+00:00"
+  },
+  {
+    "history_id": "sloh-a6049f1ca66b",
+    "run_id": "run-751594962561",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T02:06:27+00:00"
+  },
+  {
+    "history_id": "sloh-b6b4687c0938",
+    "run_id": "run-07020795fdf5",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T02:14:38+00:00"
+  },
+  {
+    "history_id": "sloh-c1b4080bdda7",
+    "run_id": "run-07020795fdf5",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T02:14:39+00:00"
+  },
+  {
+    "history_id": "sloh-ffccaad7b316",
+    "run_id": "run-cd1e734c7f21",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T02:43:42+00:00"
+  },
+  {
+    "history_id": "sloh-7ec5f7fbd0f7",
+    "run_id": "run-cd1e734c7f21",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T02:43:42+00:00"
+  },
+  {
+    "history_id": "sloh-2b6732311bbf",
+    "run_id": "run-a331375ccd6e",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T05:31:54+00:00"
+  },
+  {
+    "history_id": "sloh-3235a02e7cc1",
+    "run_id": "run-a331375ccd6e",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T05:35:55+00:00"
+  },
+  {
+    "history_id": "sloh-37fdeee01756",
+    "run_id": "run-1d2184ab1b5f",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T08:25:44+00:00"
+  },
+  {
+    "history_id": "sloh-d82b2a275174",
+    "run_id": "run-d6942e2fb0bb",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T09:19:37+00:00"
+  },
+  {
+    "history_id": "sloh-dc861b43860e",
+    "run_id": "run-d6942e2fb0bb",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T09:19:37+00:00"
+  },
+  {
+    "history_id": "sloh-aa79e8259fd2",
+    "run_id": "run-adf96b637060",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T09:21:20+00:00"
+  },
+  {
+    "history_id": "sloh-4b49a31df4af",
+    "run_id": "run-adf96b637060",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T09:24:01+00:00"
+  },
+  {
+    "history_id": "sloh-6770d4d08a61",
+    "run_id": "run-adf96b637060",
+    "previous_value": 80.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T09:24:31+00:00"
+  },
+  {
+    "history_id": "sloh-906e43b42e3a",
+    "run_id": "run-845e990b386d",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T09:33:29+00:00"
+  },
+  {
+    "history_id": "sloh-b30b6c0af630",
+    "run_id": "run-845e990b386d",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T09:33:51+00:00"
+  },
+  {
+    "history_id": "sloh-c8cf538da876",
+    "run_id": "run-8c4187330e45",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T09:48:37+00:00"
+  },
+  {
+    "history_id": "sloh-4df7dff27d6d",
+    "run_id": "run-8c4187330e45",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T09:51:18+00:00"
+  },
+  {
+    "history_id": "sloh-a71d2d501774",
+    "run_id": "run-a3edcb7f539b",
+    "previous_value": 100.0,
+    "current_value": 100.0,
+    "transition_reason": "pre_run_reset",
+    "created_at": "2026-04-04T10:29:57+00:00"
+  },
+  {
+    "history_id": "sloh-66463e712f1d",
+    "run_id": "run-a3edcb7f539b",
+    "previous_value": 100.0,
+    "current_value": 80.0,
+    "transition_reason": "correlated_breach_detected",
+    "created_at": "2026-04-04T10:33:04+00:00"
+  }
+]

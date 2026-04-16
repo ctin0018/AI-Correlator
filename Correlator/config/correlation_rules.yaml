@@ -1,0 +1,12 @@
+required_symptom_families:
+  - response_time_degradation
+  - failure_rate_increase
+  - paloalto_failure_evidence
+weights:
+  service_match: 0.20
+  journey_match: 0.20
+  mapped_slo_match: 0.15
+  source_diversity: 0.10
+  time_window: 0.15
+  symptom_family: 0.15
+  text_overlap: 0.05

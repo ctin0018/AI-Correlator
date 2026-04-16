@@ -1,0 +1,15 @@
+service_mapping:
+  dynatrace:
+    service: MIP I-Akaun
+    journey: User Login
+    mapped_slo: Login Success Rate
+  paloalto:
+    service: MIP I-Akaun
+    journey: User Login
+    mapped_slo: Login Success Rate
+servicenow_payload_defaults:
+  severity: "1"
+  impact: "1"
+  urgency: "1"
+  priority: "1"
+  source: grafana

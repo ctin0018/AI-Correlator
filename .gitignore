@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing
+.pytest_cache/
+
+# IDE Settings
+.vscode/
+
+# Environment Secrets (Important!)
+.env
+*.json
+!activation.json  # Only if you specifically want to keep this one
